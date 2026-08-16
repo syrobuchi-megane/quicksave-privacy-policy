@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickSave - プライバシーポリシー</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #00E5FF 0%, #FF4DC4 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+        .content {
+            padding: 40px;
+        }
+        h2 {
+            color: #00E5FF;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #00E5FF;
+            padding-bottom: 10px;
+        }
+        h3 {
+            color: #0D1525;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: #f9f9f9;
+        }
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        table th {
+            background: #00E5FF;
+            color: white;
+            font-weight: bold;
+        }
+        table tr:nth-child(even) {
+            background: #f5f5f5;
+        }
+        a {
+            color: #00E5FF;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            background: #f5f5f5;
+            padding: 20px 40px;
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+            border-top: 1px solid #ddd;
+        }
+        .update-date {
+            color: #999;
+            font-size: 0.9em;
+            margin-top: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>QuickSave</h1>
+            <p>プライバシーポリシー</p>
+        </div>
+
+        <div class="content">
+            <h2>1. はじめに</h2>
+            <p>QuickSave（以下「本アプリ」）は、ユーザーのプライバシーを重視しています。本ポリシーは、本アプリが収集・使用するデータの種類と、その保護方法について説明します。</p>
+
+            <h2>2. 収集するデータ</h2>
+
+            <h3>2.1 位置情報（GPS）</h3>
+            <p>本アプリは、GPS を使用して現在の位置情報を取得します。取得したデータはローカルデバイスに保存されます。外部サーバーに送信されることはありません。</p>
+
+            <h3>2.2 住所情報</h3>
+            <p>GPS座標から住所を取得するため、Google Geocoding API に位置情報を送信します。取得した住所はローカルデバイスに保存されます。Google のデータ処理方針は <a href="https://policies.google.com/privacy" target="_blank">Google プライバシーポリシー</a>をご参照ください。</p>
+
+            <h3>2.3 写真・メモ</h3>
+            <p>ユーザーが撮影した写真とメモはローカルデバイスの内部ストレージに保存されます。ギャラリーに保存するオプションを有効にした場合、デバイスのギャラリーアプリからも閲覧できるようになります。外部サーバーに送信されることはありません。</p>
+
+            <h3>2.4 ユーザー設定</h3>
+            <p>言語設定、広告表示設定などの設定情報はローカルデバイスに保存されます。外部に送信されることはありません。</p>
+
+            <h3>2.5 広告関連データ</h3>
+            <p>本アプリは Google AdMob を使用して広告を配信しています。Google AdMob による匿名データの収集と利用について詳しくは、<a href="https://policies.google.com/technologies/ads" target="_blank">Google の広告ポリシー</a>をご参照ください。</p>
+
+            <h3>2.6 課金情報</h3>
+            <p>Pro版の購買情報は Google Play Billing によって管理されます。Google のデータ処理方針は <a href="https://policies.google.com/privacy" target="_blank">Google プライバシーポリシー</a>をご参照ください。</p>
+
+            <h2>3. データの保護</h2>
+            <p>本アプリが保存するすべてのデータはローカルデバイスに暗号化されて保存されます。ユーザーのアンインストール時に、ローカルに保存されたデータは自動的に削除されます。ただし、ギャラリーに保存した写真は削除されません。</p>
+
+            <h2>4. 外部サービスの利用</h2>
+            <p>本アプリは以下の外部サービスを利用しています：</p>
+            <ul style="margin-left: 20px; margin-bottom: 15px;">
+                <li><strong>Google Play Services</strong>：位置情報の取得</li>
+                <li><strong>Google Geocoding API</strong>：GPS座標から住所への変換</li>
+                <li><strong>Google AdMob</strong>：広告の配信</li>
+                <li><strong>Google Play Billing</strong>：アプリ内課金の処理</li>
+            </ul>
+            <p>各サービスのプライバシーポリシーは、それぞれの公式ページをご参照ください。</p>
+
+            <h2>5. ユーザーの権利</h2>
+            <p>ユーザーは以下の権利を有します：</p>
+            <ul style="margin-left: 20px; margin-bottom: 15px;">
+                <li><strong>データへのアクセス</strong>：本アプリ内で自分のデータ（位置情報、メモ、写真）を確認できます</li>
+                <li><strong>データの削除</strong>：任意のタイミングで個別にデータを削除できます</li>
+                <li><strong>アプリの削除</strong>：アプリをアンインストールすることで、すべてのローカルデータが削除されます</li>
+            </ul>
+
+            <h2>6. 権限について</h2>
+            <p>本アプリは以下の権限をリクエストします：</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>権限</th>
+                        <th>用途</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>位置情報（ACCESS_FINE_LOCATION）</td>
+                        <td>GPS座標の取得</td>
+                    </tr>
+                    <tr>
+                        <td>位置情報（ACCESS_COARSE_LOCATION）</td>
+                        <td>GPS座標の取得（フォールバック）</td>
+                    </tr>
+                    <tr>
+                        <td>カメラ（CAMERA）</td>
+                        <td>写真の撮影</td>
+                    </tr>
+                    <tr>
+                        <td>通知（POST_NOTIFICATIONS）</td>
+                        <td>常駐通知の表示</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>これらの権限は、本ポリシーで説明した機能を提供するためにのみ使用されます。</p>
+
+            <h2>7. 機能制限（Free版と Pro版）</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>機能</th>
+                        <th>Free版</th>
+                        <th>Pro版</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>GPS ロギング</td>
+                        <td>無制限</td>
+                        <td>無制限</td>
+                    </tr>
+                    <tr>
+                        <td>新規保存</td>
+                        <td>30件制限</td>
+                        <td>無制限</td>
+                    </tr>
+                    <tr>
+                        <td>ギャラリー保存</td>
+                        <td>可能</td>
+                        <td>可能</td>
+                    </tr>
+                    <tr>
+                        <td>KML エクスポート</td>
+                        <td>不可</td>
+                        <td>可能</td>
+                    </tr>
+                    <tr>
+                        <td>広告表示</td>
+                        <td>あり</td>
+                        <td>なし</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>8. ポリシーの変更</h2>
+            <p>本ポリシーは予告なく変更される場合があります。変更がある場合は、本ページで公開されます。</p>
+
+            <h2>9. 問い合わせ</h2>
+            <p>本アプリのプライバシーに関するご質問やご懸念がある場合は、以下までお問い合わせください：</p>
+            <p><strong>世界の終わり民話（WEF）</strong></p>
+
+            <div class="update-date">
+                <p>最終更新：2026年8月16日</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 World's End Folklore (WEF). All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
